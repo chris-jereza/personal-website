@@ -407,6 +407,12 @@ export const site: {
       title: "Branded + Client Work",
       items: [
         {
+          title: "Cocokind: Skincare Archives",
+          url: "https://www.instagram.com/reel/DZFZuohoNjf/",
+          platform: "instagram",
+          note: "Stop-motion",
+        },
+        {
           title: "Futuristic Self-Driving Cruise Vehicle",
           url: "https://www.youtube.com/watch?v=sDIRjNzHDvM",
           platform: "youtube",
